@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# local env (secrets)
+.env
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
